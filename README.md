@@ -12,17 +12,21 @@
 
 ---
 
-## 👨🏻‍💻 Sobre mim
+👨🏻‍💻 Sobre mim
+Sou o Alexandre, estudante de Sistemas de Informação no IFSP.
 
-Sou Alexandre, estudante de Sistemas de Informação no IFSP.  
-Gosto de desenvolvimento de software, leitura e treino. Estudo diariamente para evoluir como desenvolvedor.
+Atualmente estou focado em aprofundar meus conhecimentos em Java, tanto na base quanto na utilização de Spring Boot com LLMs.
+No tempo livre, gosto de treinar, ler e sempre buscar alguma forma de evoluir — seja no código, no físico ou na cabeça.
 
-Já tive contato com diversas tecnologias, seja na faculdade ou em projetos pessoais:
+Já explorei diversas tecnologias, seja em projetos pessoais, faculdade ou curiosidade mesmo:
 
-- 💻 **Linguagens**: Java, Python, JavaScript, C#  
-- 🛠️ **Web**: HTML, CSS, Node.js, Next.js  
-- 🗃️ **Banco de Dados**: MySQL, PostgreSQL, MongoDB  
-- 🔧 **Infraestrutura**: AWS, Docker, Linux
+💻 Linguagens: Java, Python, JavaScript, C#
+
+🛠️ Web: HTML, PHP, CSS, Node.js, Next.js
+
+🗃️ Banco de Dados: MySQL, PostgreSQL, MongoDB
+
+🔧 Infra: AWS, Docker, Linux
 
 ---
 
