@@ -1,40 +1,22 @@
-## Developer. Learner. Lifter.
+<p align="left">
+  <strong>Software Developer</strong> focado no ecossistema <strong>Java</strong>, com experiência em desenvolvimento <strong>Full-Stack</strong>.<br>
+  Estudante de Sistemas de Informação no <strong>Instituto Federal de São Paulo - IFSP</strong><br>
+</p>
 
-> *"The greatest of all weaknesses is the fear of appearing weak."*  
-> ― Andrew Hunt, *The Pragmatic Programmer: From Journeyman to Master*
+<p align="left">
+  <strong>Stack:</strong> <code>Java</code>, <code>Spring Boot</code>, <code>NodeJS</code>, <code>Python</code> <br>
+  <strong>Infra & DB:</strong> <code>PostgreSQL</code>, <code>Docker</code>, <code>AWS</code>
+</p>
 
----
+<p align="left">
+  Contato:
+</p>
 
-<a href="https://github.com/leefell">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=leefell&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&title_color=DC143C&icon_color=DC143C"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leefell&layout=compact&langs_count=7&theme=midnight-purple&title_color=DC143C&icon_color=DC143C"/>
-</a>
-
----
-
-👨🏻‍💻 Sobre mim
-Sou o Alexandre, estudante de Sistemas de Informação no IFSP.
-
-Atualmente estou focado em aprofundar meus conhecimentos em Java, tanto na base quanto na utilização de Spring Boot com LLMs.
-No tempo livre, gosto de treinar, ler e sempre buscar alguma forma de evoluir — seja no código, no físico ou na cabeça.
-
-Já explorei diversas tecnologias, seja em projetos pessoais, faculdade ou curiosidade mesmo:
-
-💻 Linguagens: Java, Python, JavaScript, C#
-
-🛠️ Web: HTML, PHP, CSS, Node.js, Next.js
-
-🗃️ Banco de Dados: MySQL, PostgreSQL, MongoDB
-
-🔧 Infra: AWS, Docker, Linux
-
----
-
-## 🤝 Conecte-se comigo
-
-<a href="https://www.linkedin.com/in/alexandre-augusto-dos-santos-feltrin-ab637926b/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:alexandreaug21@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/alexandreagsf/">
+    <img src="https://img.shields.io/badge/Linkedin-0077B5?style=flat-square&logo=Linkedin&logoColor=white" alt="Linkedin">
+  </a>
+  <a href="mailto:alexandreaug21@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
