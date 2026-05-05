@@ -1,10 +1,10 @@
 <p align="left">
-  <strong>Software Developer</strong> focado no ecossistema <strong>Java</strong>, com experiência em desenvolvimento <strong>Full-Stack</strong>.<br>
-  Estudante de Sistemas de Informação no <strong>Instituto Federal de São Paulo - IFSP</strong><br>
+  <strong>Software Developer</strong> atualmente trabalhando em ecossitstema <strong>Full-Stack em SaaS</strong>.<br>
+  Estudante de Sistemas de Informação no <strong>Instituto Federal de São Paulo - IFSP.</strong><br>
 </p>
 
 <p align="left">
-  <strong>Stack:</strong> <code>Java</code>, <code>Spring Boot</code>, <code>NodeJS</code>, <code>Python</code> <br>
+  <strong>Stack:</strong> <code>Java</code>, <code>Spring Boot</code>, <code>NodeJS</code>, <code>TypeScript</code>, <code>Python</code> <br>
   <strong>Infra & DB:</strong> <code>PostgreSQL</code>, <code>Docker</code>, <code>AWS</code>
 </p>
 
