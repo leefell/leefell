@@ -1,5 +1,5 @@
 <p align="left">
-  <strong>Software Developer</strong> atualmente trabalhando em ecossitstema <strong>Full-Stack em SaaS</strong>.<br>
+  <strong>Software Developer</strong> atualmente trabalhando em ecossistema <strong>Full-Stack em SaaS</strong>.<br>
   Estudante de Sistemas de Informação no <strong>Instituto Federal de São Paulo - IFSP.</strong><br>
 </p>
 
