@@ -1,22 +1,15 @@
-<p align="left">
-  <strong>Software Developer</strong> atualmente trabalhando em ecossistema <strong>Full-Stack em SaaS</strong>.<br>
-  Estudante de Sistemas de Informação no <strong>Instituto Federal de São Paulo - IFSP.</strong><br>
-</p>
+# Alexandre Feltrin
 
-<p align="left">
-  <strong>Stack:</strong> <code>Java</code>, <code>Spring Boot</code>, <code>NodeJS</code>, <code>TypeScript</code>, <code>Python</code> <br>
-  <strong>Infra & DB:</strong> <code>PostgreSQL</code>, <code>Docker</code>, <code>AWS</code>
-</p>
+Desenvolvedor com foco em backend e experiência em desenvolvimento full-stack e infraestrutura de TI. Concluí as disciplinas e o TCC de Sistemas de Informação no IFSP, campus Votuporanga.
 
-<p align="left">
-  Contato:
-</p>
+Sou cofundador e desenvolvedor da **Unexor**, um marketplace de serviços em validação. Na Prefeitura de Monte Aprazível, desenvolvi um sistema interno para organizar matrículas, turmas e chamadas da quadra e da academia municipais.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/alexandreagsf/">
-    <img src="https://img.shields.io/badge/Linkedin-0077B5?style=flat-square&logo=Linkedin&logoColor=white" alt="Linkedin">
-  </a>
-  <a href="mailto:alexandreaug21@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</p>
+## Projetos em destaque
+
+- [**Win Dynamic Island**](https://github.com/leefell/win-dynamic-island) — Painel de produtividade para Windows com tarefas, notas, atalhos e Pomodoro. Desenvolvido com Electron, React e TypeScript.
+- [**Sistema Restaurante**](https://github.com/leefell/Sistema-Restaurante) — Aplicação para gerenciar mesas, produtos e comandas, com API Express, PostgreSQL e interface em Next.js.
+- [**Cadastro de Ninjas**](https://github.com/leefell/springboot-projetos/tree/main/CadastroDeNinjas) — API REST de cadastro de ninjas e missões em Java e Spring Boot, com migrações em Flyway e documentação OpenAPI.
+
+**Tecnologias** · TypeScript, Node.js, Express, React, Next.js, Java, Spring Boot, Python, PostgreSQL, MySQL e Docker.
+
+[LinkedIn](https://www.linkedin.com/in/alexandreagsf/) · [E-mail](mailto:alexandreaug21@gmail.com)
