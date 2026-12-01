@@ -15,10 +15,6 @@
 <h3>Contato</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/alexandreagsf/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:alexandreaug21@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail">
-  </a>
+  <a href="https://www.linkedin.com/in/alexandreagsf/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" width="94" height="28"></a>&nbsp;
+  <a href="mailto:alexandreaug21@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail" width="94" height="28"></a>
 </p>
